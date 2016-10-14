@@ -3,7 +3,7 @@ http://codehandbook.org/python-flask-and-jquery-ajax-post/
 
 * install mysql on mac: https://www.youtube.com/watch?v=MCn10HWUxwo
 
-mysql tutorial:https://www.youtube.com/watch?v=yPu6qV5byu4
+    mysql tutorial:https://www.youtube.com/watch?v=yPu6qV5byu4
 
 * html layout templates: http://getbootstrap.com/
 
